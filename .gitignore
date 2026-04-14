@@ -1,0 +1,68 @@
+# === Dependencies ===
+node_modules/
+.pnp
+.pnp.js
+
+# === Build output ===
+dist/
+dist-ssr/
+build/
+*.local
+
+# === Vite ===
+.vite/
+
+# === Environment variables ===
+# Never commit secrets, API keys, or local config
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# === Logs ===
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# === Editor and IDE files ===
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# === macOS junk ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# === Windows junk (in case you ever clone to a different machine) ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Cursor / Claude Code working files ===
+# These are local-only and shouldn't be in the repo
+.cursor/
+.claude/
+
+# === Test coverage ===
+coverage/
+*.lcov
+
+# === Misc ===
+*.tsbuildinfo
